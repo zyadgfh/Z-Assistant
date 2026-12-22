@@ -12,10 +12,10 @@
   },
   "dependencies": {
     "@maya/core": "*",
-    "@supabase/supabase-js": "^2.47.10"
+    "@supabase/supabase-js": "^2.120.1"
   },
   "devDependencies": {
-    "tsx": "^4.19.2",
+    "tsx": "^4.23.16",
     "typescript": "^5.6.3",
     "vitest": "^2.1.8"
   }
